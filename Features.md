@@ -26,8 +26,18 @@
 * Run schedule (read-only calendar control past/future)
 
 ### Metrics:
+#### Service Metrics:
+* Total Sparkle nodes
+* Sparkle cluster info
+  * Sparkle nodes table (address/name, health, size)
+* Cassandra cluster info
+  * Cassandra nodes table (address/name, health, size)
+* Spark Cluster info
+  * Spark nodes table (address/name, health, size)
+
+#### Job Metrics:
 * Total jobs scheduled
-* Total jos executed
+* Total jobs executed
 * Total jobs succeeded
 * Total jobs failed
 * Total jobs in-progress
